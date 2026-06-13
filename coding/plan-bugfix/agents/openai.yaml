@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Bugfix"
+  short_description: "Plan bug fixes before editing"
+  default_prompt: "Use $plan-bugfix to investigate the root cause and propose fix options before editing files."

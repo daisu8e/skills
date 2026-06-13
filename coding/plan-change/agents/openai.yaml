@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Change"
+  short_description: "Plan code changes before editing"
+  default_prompt: "Use $plan-change to investigate the current codebase and propose implementation options before editing files."
