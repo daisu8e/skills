@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release My Repo"
+  short_description: "Run a VERSION-based release cycle"
+  default_prompt: "Use $release-my-repo to run my VERSION-based branch release cycle with an approval gate before mutating git or GitHub state."

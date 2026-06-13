@@ -1,0 +1,13 @@
+name: skills
+version: 1.0.0
+description: APM project for skills
+author: daisu8e
+targets:
+- codex
+- claude
+dependencies:
+  apm:
+  - daisu8e/skills/git/release-my-repo
+  mcp: []
+includes: auto
+scripts: {}
