@@ -1,0 +1,23 @@
+lockfile_version: '1'
+generated_at: '2026-06-13T01:05:25.923495+00:00'
+apm_version: 0.20.0
+dependencies:
+- repo_url: daisu8e/skills
+  host: github.com
+  resolved_commit: 49a643edf5d219267f6b2e2dba5ec45798d20d42
+  virtual_path: git/release-my-repo
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/release-my-repo
+  - .agents/skills/release-my-repo/SKILL.md
+  - .agents/skills/release-my-repo/agents/openai.yaml
+  - .claude/skills/release-my-repo
+  - .claude/skills/release-my-repo/SKILL.md
+  - .claude/skills/release-my-repo/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/release-my-repo/SKILL.md: sha256:68699a44d6166310873083638a93e88d02ed00ca53424c83aa446c5edd6c69b0
+    .agents/skills/release-my-repo/agents/openai.yaml: sha256:6f30e5fbebe8b0b681703df9f9b31c30a5b6abf446769ce95282c7905e281941
+    .claude/skills/release-my-repo/SKILL.md: sha256:68699a44d6166310873083638a93e88d02ed00ca53424c83aa446c5edd6c69b0
+    .claude/skills/release-my-repo/agents/openai.yaml: sha256:6f30e5fbebe8b0b681703df9f9b31c30a5b6abf446769ce95282c7905e281941
+  content_hash: sha256:585c51f83a026ff7b50727c170912dfcb9b6421b759a5ee756dd1b001452af61
